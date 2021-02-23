@@ -1,1 +1,1 @@
-This is wiki for makin notes about proposed content to be included in the tutorial on the quantum algorithms for NISQ devices. 
+This is wiki for notes about proposed content to be included in the tutorial on the quantum algorithms for NISQ devices.
